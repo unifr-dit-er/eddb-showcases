@@ -10,7 +10,6 @@ export const LOCALES: readonly Locale[] = ['fr', 'de', 'en', 'it']
 
 export interface Translations {
   'header.title': string
-  'header.prototype': string
   'sidebar.title': string
   'sidebar.subtitle': string
   'sidebar.search.label': string

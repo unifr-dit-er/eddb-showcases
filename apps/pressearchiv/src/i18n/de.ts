@@ -2,7 +2,6 @@ import type { Labels, Translations } from './index'
 
 const translations: Translations = {
   'header.title': 'Presseartikel und graue Literatur zum Sprachenunterricht und zur Sprachenpolitik in der Schweiz',
-  'header.prototype': 'Prototyp',
   'sidebar.title': "Mehrsprachigkeit: 2014\u2060-\u20602025",
   'sidebar.subtitle': "Schweizer Pressearchiv",
   'sidebar.search.label': 'Suche',
