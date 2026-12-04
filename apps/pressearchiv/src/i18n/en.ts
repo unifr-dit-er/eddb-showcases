@@ -3,8 +3,8 @@ import type { Labels, Translations } from './index'
 const translations: Translations = {
   'header.title': 'Press articles and grey literature on language teaching and language policy in Switzerland',
   'header.prototype': 'Prototype',
-  'sidebar.title': "Swiss Press Archive",
-  'sidebar.subtitle': "Multilingualism: 2014–2025",
+  'sidebar.title': "Multilingualism: 2014\u2060–\u20602025",
+  'sidebar.subtitle': "Swiss Press Archive",
   'sidebar.search.label': 'Search',
   'sidebar.search.placeholder': 'Title, author, keyword…',
   'sidebar.series.label': 'Series',

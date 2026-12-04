@@ -3,8 +3,8 @@ import type { Labels, Translations } from './index'
 const translations: Translations = {
   'header.title': 'Articoli di stampa e letteratura grigia sull’insegnamento delle lingue e sulla politica linguistica in Svizzera',
   'header.prototype': 'Prototipo',
-  'sidebar.title': "Archivio stampa svizzera",
-  'sidebar.subtitle': "Multilinguismo: 2014-2025",
+  'sidebar.title': "Multilinguismo: 2014\u2060-\u20602025",
+  'sidebar.subtitle': "Archivio stampa svizzera",
   'sidebar.search.label': 'Ricerca',
   'sidebar.search.placeholder': 'Titolo, autore/autrice, parola chiave…',
   'sidebar.series.label': 'Serie',
