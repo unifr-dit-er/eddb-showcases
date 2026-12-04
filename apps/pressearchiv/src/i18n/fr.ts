@@ -3,8 +3,8 @@ import type { Labels, Translations } from './index'
 const translations: Translations = {
   'header.title': 'Articles de presse et littérature grise sur l’enseignement des langues et la politique linguistique en Suisse',
   'header.prototype': 'Prototype',
-  'sidebar.title': "Archives de presse suisse",
-  'sidebar.subtitle': "Plurilinguisme : 2014-2025",
+  'sidebar.title': "Plurilinguisme\u00a0: 2014\u2060-\u20602025",
+  'sidebar.subtitle': "Archives de presse suisse",
   'sidebar.search.label': 'Recherche',
   'sidebar.search.placeholder': 'Titre, auteur·e, mot-clé…',
   'sidebar.series.label': 'Série',
